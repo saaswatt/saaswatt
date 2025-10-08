@@ -13,7 +13,7 @@
 
 ## 💻 Tech & Security Stack
 - **Linux** — Kali Linux, Ubuntu; Desktop: Xfce; init/system: systemd
-- **Tools:** \Wireshark`, `nmap`, `Metasploit`, `Burp Suite`, `Snort` (network analysis, scanning, web testing, IDS)`
+- **Tools:** `Wireshark`, `nmap`, `Metasploit`, `Burp Suite`, `Snort` (network analysis, scanning, web testing, IDS)
 - **Scripting:** Python 3 — automation, security tooling, quick utilities
 - **Networking:** TCP/IP fundamentals, OSPF, DHCP, VLANs, firewall configuration; secure transfer protocols (SFTP, TLS)
 - **IAM & Security:** Authentication, RBAC, MFA, access control models, end-to-end security patterns
