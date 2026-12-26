@@ -2,10 +2,10 @@
 **Cybersecurity · Network Security · IAM · Python Automation** <br>
 **📫 How to reach me-** <br> 
 **Email- saswatkumar.pandey@gmail.com** <br>
-**LINKEDIN- www.linkedin.com/in/saswatkumarpandey**
+**LINKEDIN- www.linkedin.com/in/saswat-kumar-pandey**
 
 ## 🛡️ About Me
-🎓 B.Tech, CSE (Specialization: Cybersecurity) — 3rd year (Expected graduation: 2026) — ITER, SOA
+🎓 B.Tech, CSE (Specialization: Cybersecurity) — (Graduated: 2026) — ITER, SOA
 🔐 Passionate about Cybersecurity, Network Security, and IAM
 ⚡ Exploring automation, scripting and tool development within Linux environments (systemd, Bash, Python)
 🌐 I build secure networking solutions, centralized logging systems, and cross-platform tools.
